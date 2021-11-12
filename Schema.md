@@ -24,6 +24,7 @@
 ## `todos`
 
 |column name   |   data type	|  details |
+|---|---|---|
 | `id`  | integer  |  not null, primary key |
 | `note_id`  |  integer | not null, foriegn key  |
 | `due_date` | datetime  | not null  |
