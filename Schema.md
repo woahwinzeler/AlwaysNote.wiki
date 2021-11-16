@@ -27,7 +27,6 @@
 |column name   |   data type	|  details |
 |---|---|---|
 | `id`  | integer  |  not null, primary key |
-| `due_date` | datetime  | not null  |
 | `title` |  string | not null|
 | `description` |  string | not null  |
 |  `updated_at` | datetime  |  not null |
