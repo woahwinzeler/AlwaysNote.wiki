@@ -27,6 +27,7 @@
 |column name   |   data type	|  details |
 |---|---|---|
 | `id`  | integer  |  not null, primary key |
+| `user_id` |  integer | not null, forgein key |
 | `title` |  string | not null|
 | `description` |  string | not null  |
 |  `updated_at` | datetime  |  not null |
