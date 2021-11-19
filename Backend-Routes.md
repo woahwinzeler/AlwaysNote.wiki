@@ -3,32 +3,33 @@
 * GET /
 
 
-## Users
+## API Endpoints
+### ```users```
 
-* POST /api/users
+* ```POST /api/users```
 
-## Sessions
+### ```Sessions```
 
-* POST /api/sessions login
-* DELETE /api/sessions logout 
+* ```POST /api/sessions``` login
+* ```DELETE /api/sessions``` logout 
 
-## Notes
+### ```Notes```
 
-* POST /notes/.id -- creates new note
-* PATCH /notes/.id -- updates note
-* DELETE /notes/.id -- Deletes notes
+* ```POST /notes/.id``` -- creates new note
+* ```PATCH /notes/.id``` -- updates note
+* ```DELETE /notes/.id``` -- Deletes notes
 
-## Tags
+### ```Tags```
 
-* POST /tags/.id -- creates new note
-* PATCH /tags/.id -- updates note
-* DELETE /tags/.id -- Deletes notes
+* ```POST /tags/.id``` -- creates new note
+* ```PATCH /tags/.id``` -- updates note
+* ```DELETE /tags/.id``` -- Deletes notes
 
-## Notebooks
+### ```Notebooks```
 
-* GET /notebooks/ -- returns index of Notebooks 
-* GET /notebooks/.id -- returns notebook with noteIndex 
-* POST /notebooks/.id -- creates new notebook
-* PATCH /notebooks/.id -- updates notebook
-* DELETE /notebooks/.id -- Deletes notebook
+* ```GET /notebooks/``` -- returns index of Notebooks 
+* ```GET /notebooks/.id``` -- returns notebook with noteIndex 
+* ```POST /notebooks/.id``` -- creates new notebook
+* ```PATCH /notebooks/.id``` -- updates notebook
+* ```DELETE /notebooks/.id``` -- Deletes notebook
 
