@@ -2,7 +2,7 @@
 
 Welcome to AlwaysNote! AlwaysNote is an [Evernote](https://evernote.com/) clone that aims to provide users with a simple yet flexible notetaking experience. Inspired by thousands of years of note-taking on pen and paper, AlwaysNote is committed to providing all the benefits of traditional note-taking in a digital landscape. 
 
-Take notes here. 
+Take notes [here](#). 
 
 [Backend Routes](https://github.com/woahwinzeler/AlwaysNote/wiki/Backend-Routes) 
 
