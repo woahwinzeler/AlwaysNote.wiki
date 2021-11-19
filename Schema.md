@@ -6,7 +6,7 @@
 |  `username` | string   | not null, unique, indexed   |
 |  `email` | string  |  not null, unique, indexed  |
 | `password_digest`  | string  |  not null |
-|   `session_token`| string  | not null, indexed, unique  |
+|   `session_token`| string  | not null, unique, indexed |
 |  `updated_at` | datetime  |  not null |
 |  `created_at` | datetime  |  not null |
 
@@ -24,7 +24,7 @@
 |column name   |   data type	|  details |
 |---|---|---|
 | `id`  | integer  |  not null, primary key |
-| `notebook_id`  |  integer | not null, foriegn key  |
+| `notebook_id`  |  integer | not null, foriegn key, indexed  |
 | `title` |  string | not null|
 | `body` |  string |  |
 |  `updated_at` | datetime  |  not null |
