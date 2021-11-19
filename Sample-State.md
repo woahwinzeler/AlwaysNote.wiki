@@ -8,6 +8,7 @@
           title: "My notebook",
           Description: "My first notebook"
           userId: 1
+          tags: [1, 2]
           }
     },
     users: {
@@ -23,6 +24,7 @@
            title: "Today's note"
            body:  "the body of my note"
            NotebookId: 3
+           tags: [2]
 
         }
     }
