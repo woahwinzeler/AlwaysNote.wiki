@@ -8,7 +8,7 @@
           title: "My notebook",
           description: "My first notebook"
           userId: 1,
-          notes: [3, 8, 19]
+          notes: [1]
           }
     },
     users: {
