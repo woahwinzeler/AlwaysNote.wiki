@@ -23,7 +23,7 @@
 
 
 * ```/user/.id/notebooks```
-* * ```Shelf```
+* * ```SideBar```
 * * * ```NotebooksIndex```
 * * * * ```NotebooksIndexItem```
 * * * * *  ```DeleteNotebookButton```
