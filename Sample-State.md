@@ -8,13 +8,13 @@
           title: "My notebook",
           Description: "My first notebook"
           userId: 1
-          tags: [1, 2]
           }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "blue_macaw",  
+        tags: [1, 2]     
       }
     },
     notes: {
