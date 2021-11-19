@@ -4,26 +4,29 @@
 * * ```loginLink```
 * * ```signUpLink```
 
-* /login
+* ```/login```
 * * ```loginForm```
 
-* /signup
+* ```/signup```
 * * ```signUpForm```
 
-* /user/.id/notebooks 
+* ```/user/.id/notebooks```
 * * ```NotebookMenu```
 * * * ```NotebooksIndex```
 * * * * ```NotebooksIndexItem```
 * * * ```CreateNotebook```
 
-* /user/.id/tags 
+* ```/user/.id/tags ```
 * * ```TagMenu```
 * * * ```TagsIndex```
-* * * * ``TagsIndexItem```
+* * * * ```TagsIndexItem```
 * * * ```CreateTag```
 * * * * ```CreateTagForm```
 
-* /user/.id/notebooks/.id
+* ```/user/.id/notebooks/.id/note/.id``` note/.id is optional 
+* * `home` (/user/.id/notebooks)
+* * ```NotebookIndexDropdown``` (closed)
+* * * ```NotebookIndex``` (on open)
 * * ```NotebookShow```
 * * * ```noteIndex```
 * * * ```CreateTag```
