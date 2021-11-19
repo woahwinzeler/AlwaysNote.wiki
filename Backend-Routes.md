@@ -15,22 +15,22 @@
 
 ### ```Notes```
 
-* ```POST /notes/.id``` -- creates new note
-* ```PATCH /notes/.id``` -- updates note
-* ```DELETE /notes/.id``` -- Deletes notes
+* ```POST /note/.id``` Creates new note
+* ```PATCH /notes/.id``` Updates note
+* ```DELETE /note/.id``` Deletes note
 
 ### ```Tags```
 
-* ```GET /tags/``` -- returns tag index 
-* ```GET /tags/:id``` -- returns notesIndex for a particular tag 
-* ```POST /tags/:tagId``` -- Creates new tag
-* ```DELETE /tags/:tagId``` -- Deletes tags
+* ```GET /tags/``` Returns tag index 
+* ```GET /tag/:id``` Returns notesIndex for a particular tag 
+* ```POST /tag/:tagId``` Creates new tag
+* ```DELETE /tag/:tagId``` Deletes tag
 
 ### ```Notebooks```
 
-* ```GET /notebooks/``` -- returns index of Notebooks for a particular user 
-* ```GET /notebooks/.id``` -- returns notebook with noteIndex 
-* ```POST /notebooks/.id``` -- creates new notebook
-* ```PATCH /notebooks/.id``` -- updates notebook
-* ```DELETE /notebooks/.id``` -- Deletes notebook
+* ```GET /notebooks/``` Returns index of Notebooks for a particular user 
+* ```GET /notebooks/.id``` Returns a Notebook with a notesIndex 
+* ```POST /notebook/.id``` Creates new notebook
+* ```PATCH /notebook/.id``` Updates a notebook
+* ```DELETE /notebook/.id``` Deletes a notebook
 
