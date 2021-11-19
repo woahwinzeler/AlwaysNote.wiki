@@ -2,20 +2,19 @@
 ```js
 {
   entities: {
-    Notebooks: {
+    notebooks: {
       1: {
           id: 1,
           title: "My notebook",
-          Description: "My first notebook"
+          description: "My first notebook"
           userId: 1,
-          Notes: [3, 8, 19]
+          notes: [3, 8, 19]
           }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",  
-        tags: [1, 2]     
+        username: "blue_macaw"    
       }
     },
     notes: {
@@ -24,10 +23,19 @@
            userId: 11,
            title: "Today's note"
            body:  "the body of my note"
-           NotebookId: 3
+           notebookId: 3
            tags: [2]
 
         }
+    }
+  },
+  tags: {
+    2: {
+        id: 2 
+        title: 'tag'
+        color: [101, 99, 210]
+        userId: 11
+        notes: [12, 99, 122] 
     }
   },
   ui: {
@@ -36,7 +44,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    Note: ["You must save a note to a Notebook"],
+    message: ["You must save a note to a Notebook"],
   },
   session: { currentUserId: 11 }
 }
