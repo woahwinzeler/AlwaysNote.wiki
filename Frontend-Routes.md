@@ -5,45 +5,61 @@
     * ```signUpLink```
 
 * ```/login```
-* * ```loginForm```
+  * ```loginForm```
 
 * ```/signup```
-* * ```signUpForm```
+  * ```signUpForm```
 
 * ```/home```
-* * ```Shelf```
-* * * ```NotebooksIndex```
-* * * * ```NotebooksIndexItem```
-* * * ```CreateNotebook```
-* * ```TagMenu```
-* * * ```TagsIndex```
-* * * * ```TagsIndexItem```
-* * * ```CreateTag```
-* * * * ```CreateTagForm```
+  * ```Shelf```
+   * ```NotebooksIndex```
+     * ```NotebooksIndexItem```
+   * ```CreateNotebook```
+  * ```TagShelf```
+    * ```TagsIndex```
+      * ```TagsIndexItem```
+   * ```CreateTag```
+     * ```CreateTagForm```
 
 
-* ```/user/.id/notebooks```
-* * ```SideBar```
-* * * ```NotebooksIndex```
-* * * * ```NotebooksIndexItem```
-* * * * *  ```DeleteNotebookButton```
-* * * ```CreateNotebook```
+
+* ```notebooks/:.notebookId/note/:noteId```
+  * ```NoteSideBar```
+    * ```NotebooksIndex```
+      * ```NotebooksIndexItem``` (Can be open or closed)
+        *  ```DeleteNotebookButton```
+        *```NotesIndex```
+          *```NotesIndexItem```
+            *```DeleteNoteButton```
+            *```CreateNoteButton```
+            *```ShowTag```
+            *```AddTagForm```
+            *```RemoveTag```
+      * ```CreateNotebook```
+    *```ShowNote```
+      *```RichTextBar```
+
+
 
 * ```/user/.id/tags ```
-* * ```TagMenu```
-* * * ```TagsIndex```
-* * * * ```TagsIndexItem```
-* * * ```CreateTag```
-* * * * ```CreateTagForm```
+  * ```TagSideBar```
+    * ```TagsIndex```
+      * ```TagsIndexItem``` (Can be open or closed)
+         *```RemoveTagButton```
+         *```(on open)``
+         *```NotesIndex```
+          *```NotesIndexItem```
+            *```DeleteNoteButton```
+            *```CreateNoteButton```
+            *```ShowTag```
+            *```AddTagForm```
+            *```RemoveTag```
+    * ```CreateTag```
+      * ```CreateTagForm```
+  *```ShowNote```
+      *```RichTextBar```
 
-* ```/user/.id/notebooks/.id/note/.id``` note/.id is optional 
-* * `home` (/user/.id/notebooks)
-* * ```NotebookIndexDropdown``` (closed)
-* * * ```NotebookIndex``` (on open)
-* * ```NotebookShow```
-* * * ```noteIndex```
-* * * ```CreateTag```
-* * ```noteShow```
+
 
 
 
