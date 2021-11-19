@@ -1,5 +1,6 @@
+```
 * /
-* * Root
+* * Splash
 * /login
 * /signup
 * /notebooks 
@@ -9,3 +10,5 @@
 * * NotebookShow
 * /notebooks/new
 * * NotebookForm
+
+```
