@@ -10,8 +10,20 @@
 * ```/signup```
 * * ```signUpForm```
 
+*```/home```
+* * ```Shelf```
+* * * ```NotebooksIndex```
+* * * * ```NotebooksIndexItem```
+* * * ```CreateNotebook```
+* * ```TagMenu```
+* * * ```TagsIndex```
+* * * * ```TagsIndexItem```
+* * * ```CreateTag```
+* * * * ```CreateTagForm```
+
+
 * ```/user/.id/notebooks```
-* * ```NotebookMenu```
+* * ```Shelf```
 * * * ```NotebooksIndex```
 * * * * ```NotebooksIndexItem```
 * * * ```CreateNotebook```
