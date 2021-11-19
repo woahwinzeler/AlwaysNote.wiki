@@ -1,6 +1,6 @@
 ## HTML
 
-* ```GET /````
+* ```GET /```
 
 
 ## API Endpoints
@@ -21,9 +21,10 @@
 
 ### ```Tags```
 
-* ```POST /tags/.id``` -- creates new note
-* ```PATCH /tags/.id``` -- updates note
-* ```DELETE /tags/.id``` -- Deletes notes
+* ```GET /tags/``` -- returns tag index 
+* ```GET /tags/:id``` -- returns notesIndex for a particular tag 
+* ```POST /tags/:tagId``` -- Creates new tag
+* ```DELETE /tags/:tagId``` -- Deletes tags
 
 ### ```Notebooks```
 
