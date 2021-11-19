@@ -16,11 +16,26 @@
 |---|---|---|
 | `id`  | integer  |  not null, primary key |
 | `user_id`  |  integer | not null, foriegn key  |
-|  `title` | string  |  not null   |
-|  `body` | string  |  not null   |
-| `notebook_id`  |  integer | not null, foriegn key  |
+| `title` |  string | not null|
+| `body` |  string |  |
 |  `updated_at` | datetime  |  not null |
 |  `created_at` | datetime  |  not null |
+
+## `tags`
+
+|column name   |   data type	|  details |
+|---|---|---|
+| `id`  | integer  |  not null, primary key |
+| `name`  |  string | not null  |
+| `color`  |  string | not null  |
+
+## `note-tags`
+
+|column name   |   data type	|  details |
+|---|---|---|
+| `id`  | integer  |  not null, primary key |
+| `tag_id`  | integer  | not null  |
+| `note_id`  |  integer | not null  |
 
 ## `Notebooks`
 
