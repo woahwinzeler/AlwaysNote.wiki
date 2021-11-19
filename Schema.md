@@ -29,7 +29,7 @@
 | `name`  |  string | not null  |
 | `color`  |  string | not null  |
 
-## `note-tags`
+## `note_tags`
 
 |column name   |   data type	|  details |
 |---|---|---|
