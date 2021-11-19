@@ -10,7 +10,7 @@
 * ```/signup```
 * * ```signUpForm```
 
-*```/home```
+* ```/home```
 * * ```Shelf```
 * * * ```NotebooksIndex```
 * * * * ```NotebooksIndexItem```
@@ -26,6 +26,7 @@
 * * ```Shelf```
 * * * ```NotebooksIndex```
 * * * * ```NotebooksIndexItem```
+* * * * *  ```DeleteNotebookButton```
 * * * ```CreateNotebook```
 
 * ```/user/.id/tags ```
