@@ -1,6 +1,6 @@
 ## HTML
 
-* GET /
+* ```GET /````
 
 
 ## API Endpoints
