@@ -1,5 +1,4 @@
 # AlwaysNote
-an Evernote clone: a note-taking application
 
 ## MVP List 
 
