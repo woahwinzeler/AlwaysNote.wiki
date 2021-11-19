@@ -28,7 +28,7 @@
 
 ### ```Notebooks```
 
-* ```GET /notebooks/``` -- returns index of Notebooks 
+* ```GET /notebooks/``` -- returns index of Notebooks for a particular user 
 * ```GET /notebooks/.id``` -- returns notebook with noteIndex 
 * ```POST /notebooks/.id``` -- creates new notebook
 * ```PATCH /notebooks/.id``` -- updates notebook
