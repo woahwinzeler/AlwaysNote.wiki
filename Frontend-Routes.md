@@ -1,8 +1,8 @@
 
 * ```/```
 * * ```Splash```
-* * ```loginLink```
-* * ```signUpLink```
+* * * ```loginLink```
+* * * ```signUpLink```
 
 * ```/login```
 * * ```loginForm```
