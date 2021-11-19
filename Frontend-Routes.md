@@ -27,7 +27,7 @@
   * ```NoteSideBar```
     * ```TagNotebookSlider```
     * ```NotebooksIndex```
-      * ```NotebooksIndexItem``` O/C
+      * ```NotebooksIndexItem``` 
         *  ```DeleteNotebookButton```
         * ```NotesIndex```
           * ```NotesIndexItem```
@@ -46,7 +46,7 @@
   * ```TagSideBar```
     * ```TagNotebookSlider```
     * ```TagsIndex```
-      * ```TagsIndexItem``` O/C
+      * ```TagsIndexItem``` 
          * ```RemoveTagButton```
          * ```NotesIndex``` 
           * ```NotesIndexItem```
