@@ -45,7 +45,7 @@
       * ```TagsIndexItem``` 
          * ```RemoveTagButton```
          * ```NotesIndex``` 
-          * ```NotesIndexItem```  DeleteNoteButton, CreateNoteButton, AddTag, RemoveTag
+          * ```NotesIndexItem```  -- DeleteNoteButton, CreateNoteButton, AddTag, RemoveTag
             * ```ShowTag```
     * ```CreateTag```
       * ```CreateTagForm```
