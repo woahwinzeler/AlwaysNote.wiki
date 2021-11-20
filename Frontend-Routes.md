@@ -27,8 +27,7 @@
   * ```NoteSideBar```
     * ```TagNotebookSlider```
     * ```NotebooksIndex```
-      * ```NotebooksIndexItem``` 
-        *  ```DeleteNotebookButton```
+      * ```NotebooksIndexItem```  -- DeleteNotebookButton
         * ```NotesIndex```
           * ```NotesIndexItem``` -- DeleteNoteButton, CreateNoteButton, AddTagForm, RemoveTag
             * ```ShowTag```
@@ -42,11 +41,10 @@
   * ```TagSideBar```
     * ```TagNotebookSlider```
     * ```TagsIndex```
-      * ```TagsIndexItem``` 
-         * ```RemoveTagButton```
+      * ```TagsIndexItem``` -- RemoveTagButton
          * ```NotesIndex``` 
-          * ```NotesIndexItem```  -- DeleteNoteButton, CreateNoteButton, AddTag, RemoveTag
-            * ```ShowTag```
+           * ```NotesIndexItem```  -- DeleteNoteButton, CreateNoteButton, AddTag, RemoveTag
+             * ```ShowTag```
     * ```CreateTag```
       * ```CreateTagForm```
   * ```ShowNote```
