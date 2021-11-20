@@ -42,9 +42,11 @@
 | `id`  | integer  |  not null, primary key |
 | `name`  |  string | not null  |
 | `color`  |  string | not null  |
+| `user_id`  |  integer | not null, foriegn key  |
 |  `updated_at` | datetime  |  not null |
 |  `created_at` | datetime  |  not null |
 
+* 
 * ```has_and_belongs_to_many notes```
 * ```belongs_to users```
 
@@ -54,7 +56,6 @@
 |---|---|---|
 | `id`  | integer  |  not null, primary key |
 | `tag_id`  | integer  | not null  |
-| `user_id`  |  integer | not null  |
 | `note_id`  |  integer | not null  |
 |  `updated_at` | datetime  |  not null |
 |  `created_at` | datetime  |  not null |
