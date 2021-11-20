@@ -70,7 +70,7 @@
 |  `created_at` | datetime  |  not null |
 
 * ```author_id``` references ```user```
-* ```has_one user```
+* ```belongs_to user```
 * ```has_many notes```
 
 
