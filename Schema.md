@@ -65,7 +65,7 @@
 | `id`  | integer  |  not null, primary key |
 | `author_id` |  integer | not null, forgein key |
 | `title` |  string | not null|
-| `description` |  string | not null  |
+| `description` |  string | |
 |  `updated_at` | datetime  |  not null |
 |  `created_at` | datetime  |  not null |
 
