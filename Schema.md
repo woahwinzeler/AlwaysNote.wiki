@@ -15,8 +15,6 @@
 * index on ```email, unique: true```
 * ```has_many notebooks```
 * ```has_many notes, through: notebook```
-* ```has_many tags```
-* ```has many notes, through: tags```
 
 
 ## `notes`
