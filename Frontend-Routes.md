@@ -23,38 +23,30 @@
 
 
 
-* ```notebooks/:.notebookId/notes/:noteId```
+* ```notebooks/:notebookId/notes/:noteId```
   * ```NoteSideBar```
     * ```TagNotebookSlider```
     * ```NotebooksIndex```
       * ```NotebooksIndexItem``` 
         *  ```DeleteNotebookButton```
         * ```NotesIndex```
-          * ```NotesIndexItem```
-            * ```DeleteNoteButton```
-            * ```CreateNoteButton```
+          * ```NotesIndexItem``` -- DeleteNoteButton, CreateNoteButton, AddTagForm, RemoveTag
             * ```ShowTag```
-            * ```AddTagForm```
-            * ```RemoveTag```
       * ```CreateNotebook```
    * ```ShowNote```
      * ```RichTextBar```
 
 
 
-* ```/tags/:tag.title/notes/:noteId ```
+* ```/tags/:tag/notes/:noteId ```
   * ```TagSideBar```
     * ```TagNotebookSlider```
     * ```TagsIndex```
       * ```TagsIndexItem``` 
          * ```RemoveTagButton```
          * ```NotesIndex``` 
-          * ```NotesIndexItem```
-            * ```DeleteNoteButton```
-            * ```CreateNoteButton```
+          * ```NotesIndexItem```  DeleteNoteButton, CreateNoteButton, AddTag, RemoveTag
             * ```ShowTag```
-            * ```AddTagForm```
-            * ```RemoveTag```
     * ```CreateTag```
       * ```CreateTagForm```
   * ```ShowNote```
